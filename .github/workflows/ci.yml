@@ -10,14 +10,15 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Checking code"
+      - run: exit 1
 
   test:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Running tests"
+      - run: echo "Test passed"
 
   build:
+    needs: [lint, test]
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Building package"
+      - run: echo "Build passed"
