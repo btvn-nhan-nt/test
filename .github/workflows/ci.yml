@@ -1,0 +1,15 @@
+name: My First CI
+
+on: push
+
+jobs:
+    hello:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Say hello
+              run: echo "Hello CI!"
+
+
+            - name: Check Python
+              run: python --version
